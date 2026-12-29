@@ -1,0 +1,25 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1440, height: 1000 } })).newPage();
+await p.goto('https://syedshahabalii-qarzwatch.hf.space/', { waitUntil: 'networkidle', timeout: 120000 });
+await p.getByRole('tab', { name: 'Try it' }).click();
+await p.waitForTimeout(1500);
+await p.locator('textarea').first().fill('They keep calling my family and threatening me even after I repaid the loan.');
+const btn = p.getByRole('button', { name: /classify|check|submit|run/i }).first();
+await btn.click().catch(() => p.keyboard.press('Enter'));
+await p.waitForTimeout(40000);
+await p.screenshot({ path: 'assets/shots/qarzwatch-try.png' });
+console.log('QARZ TRY:', (await p.locator('body').innerText()).replace(/\s+/g, ' ').slice(0, 900));
+await p.getByRole('tab', { name: 'App ranking' }).click(); await p.waitForTimeout(2500);
+await p.screenshot({ path: 'assets/shots/qarzwatch-ranking.png' });
+
+await p.goto('https://syedshahabalii-odi-cricket-bowling.hf.space/', { waitUntil: 'networkidle', timeout: 120000 });
+await p.waitForTimeout(6000);
+const f = p.frameLocator('iframe').first();
+const root = (await p.locator('iframe').count()) ? f : p;
+await root.getByText('Predict Wickets').click(); await p.waitForTimeout(3000);
+await root.getByRole('button', { name: 'Predict' }).click(); await p.waitForTimeout(4000);
+await p.screenshot({ path: 'assets/shots/odi-predict.png' });
+const txt = (await p.locator('iframe').count()) ? await f.locator('body').innerText() : await p.locator('body').innerText();
+console.log('ODI:', txt.replace(/\s+/g, ' ').slice(0, 700));
+await b.close();

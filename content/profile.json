@@ -1,0 +1,1114 @@
+{
+  "_about": "Evidence record for the portfolio. Every fact carries the source it came from. The site reads this file (through content/index.ts); edit facts here, not in components. LinkedIn post dates are relative ('3mo') as shown on 2026-12-29 and are stored as approximate months.",
+  "_collected": "2026-12-26 to 2026-12-29",
+  "person": {
+    "name": "Mohammed Shahab",
+    "nameNote": "Spelled 'Mohammed Shahab' everywhere on the site, as instructed. GitHub README and certificates say 'Muhammad Shahab'; LinkedIn says 'Shahab Kazmi'. See GAPS.md.",
+    "role": "BS Data Science student",
+    "headline": "Data science student who ships ML models, AI apps and the APIs behind them.",
+    "location": "Lahore, Pakistan",
+    "email": "shahabkazmi125@gmail.com",
+    "links": {
+      "github": "https://github.com/Shahab124",
+      "linkedin": "https://www.linkedin.com/in/shahab-kazmi-96a1a1355",
+      "huggingface": "https://huggingface.co/Syedshahabalii"
+    },
+    "lookingFor": "Internships and junior roles in data, AI or backend development",
+    "sources": [
+      "user brief",
+      "https://www.linkedin.com/in/shahab-kazmi-96a1a1355 (headline 'Student at University of the Punjab', location 'Lahore, Punjab, Pakistan')"
+    ]
+  },
+  "education": [
+    {
+      "degree": "BS Data Science",
+      "school": "University of the Punjab — Punjab University College of Information Technology (PUCIT / FCIT)",
+      "city": "Lahore",
+      "start": "2024",
+      "end": "2028",
+      "sources": [
+        "user brief",
+        "LinkedIn Education: 'University of the Punjab 2024 – 2028'",
+        "GitHub profile README: 'University of the Punjab, Department of Data Science'"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "ta-dsa",
+      "title": "Teaching Assistant, Data Structures & Algorithms",
+      "org": "PUCIT, University of the Punjab",
+      "start": "2026-09",
+      "end": null,
+      "dateNote": "Approximate: LinkedIn post 'started as a Teaching Assistant for Data Structures & Algorithms', shown as 3 months ago on 2026-12-29. Not in the user brief; see GAPS.md.",
+      "description": "Helping students with arrays, trees, graphs and dynamic programming, and with problem-solving strategies that go beyond syntax.",
+      "skills": [
+        "C++",
+        "Data structures",
+        "Algorithms",
+        "Teaching"
+      ],
+      "sources": [
+        "LinkedIn post (recent-activity), ~3mo before 2026-12-29"
+      ]
+    },
+    {
+      "id": "ta-oop",
+      "title": "Teaching Assistant, Object-Oriented Programming",
+      "org": "PUCIT, University of the Punjab",
+      "start": "2026-03",
+      "end": null,
+      "description": "Supports lab work, guides students in writing clean C++ and in using OOP to model real problems.",
+      "skills": [
+        "C++",
+        "OOP",
+        "Teaching"
+      ],
+      "sources": [
+        "user brief: 'Object-Oriented Programming (from Mar 2026)'",
+        "LinkedIn post 'Started my role as an Object-Oriented Programming TA', ~10mo before 2026-12-29"
+      ]
+    },
+    {
+      "id": "ta-pf",
+      "title": "Teaching Assistant, Programming Fundamentals",
+      "org": "PUCIT – FCIT, University of the Punjab",
+      "start": "2025-11",
+      "end": "2026-03",
+      "description": "First teaching role: helping first-semester students with programming fundamentals in C++ labs.",
+      "skills": [
+        "C++",
+        "Teaching"
+      ],
+      "sources": [
+        "user brief: 'Programming Fundamentals (Nov 2025-Mar 2026)'",
+        "LinkedIn post 'starting a new position as Teaching Assistant Programming Fundamentals at PUCIT - FCIT', ~1yr before 2026-12-29"
+      ]
+    },
+    {
+      "id": "flyrank",
+      "title": "Backend AI Engineer Intern",
+      "org": "FlyRank",
+      "start": "2026-08",
+      "end": null,
+      "dateNote": "Month from repository dates (flyrank-task-api created 2026-08-17, flyrank-triage-api 2026-08-24). End date not found.",
+      "description": "Backend track assignments: a FastAPI + SQLite task API, Supabase-backed JWT authentication, and an LLM triage endpoint with a hand-labelled eval set.",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Supabase Auth",
+        "JWT",
+        "LLM APIs",
+        "Evals",
+        "Docker"
+      ],
+      "sources": [
+        "user brief",
+        "Documents/Flyrank internship/*/README.md ('FlyRank Internship, Backend Track')",
+        "https://github.com/Shahab124/flyrank-task-api",
+        "https://github.com/Shahab124/flyrank-auth-api",
+        "https://github.com/Shahab124/flyrank-triage-api"
+      ]
+    },
+    {
+      "id": "oibsip",
+      "title": "Data Science Intern",
+      "org": "Oasis Infobyte (OIBSIP)",
+      "start": "2026-07",
+      "end": "2026-08",
+      "dateNote": "LinkedIn start post ~5mo and task posts ~4mo before 2026-12-29; repo created 2026-07-24, last updated 2026-08-03.",
+      "description": "Completed all five tasks of the Data Science track (three were required): classification, time-series EDA, regression, NLP spam detection and sales prediction, each with a documented README.",
+      "skills": [
+        "Python",
+        "pandas",
+        "scikit-learn",
+        "NLP",
+        "TF-IDF",
+        "Random Forest",
+        "Jupyter"
+      ],
+      "sources": [
+        "https://github.com/Shahab124/OIBSIP",
+        "C:/Users/User/OIBSIP/README.md",
+        "LinkedIn posts: internship start + OIBSIP Task 1–5"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "rag-pdf-chatbot",
+      "title": "RAG PDF Chatbot",
+      "clusters": [
+        "ai-apps",
+        "ml"
+      ],
+      "year": "2025",
+      "date": "2025-12",
+      "team": "Solo, university course project",
+      "status": "live-with-issue",
+      "summary": "Upload PDFs, ask questions, get answers grounded only in those documents, with file and page citations.",
+      "stack": [
+        "Python",
+        "Gradio",
+        "pypdf",
+        "scikit-learn TF-IDF (live)",
+        "sentence-transformers all-MiniLM-L6-v2 (repo)",
+        "NumPy",
+        "Groq API · Llama 3.3 70B",
+        "gTTS (repo)"
+      ],
+      "facts": [
+        "Chunking: sentence split, chunks up to 1,200 characters with 200-character overlap",
+        "Retrieval: cosine similarity; repo uses normalised MiniLM embeddings, live Space uses TF-IDF",
+        "Top-k chunks adjustable 1–8 in the live UI (default 4 in repo code)",
+        "System prompt restricts answers to the uploaded PDFs and asks for file + page references",
+        "Live UI shows a PDF preview, top-k and temperature controls"
+      ],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/RAGCHATBOT",
+        "demo": "https://huggingface.co/spaces/Syedshahabalii/RAGCHATBOT"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Upload, indexing and retrieval work (returned 'Sources: sample.pdf (p.1)'). The answer step returned 'Error 404 from GROQ: model llama-3.3-70b-versatile does not exist or you do not have access to it'.",
+        "fix": "Check the Groq API key in the Space secrets and set GROQ_MODEL to a model the key can access."
+      },
+      "caseStudy": true,
+      "sources": [
+        "https://github.com/Shahab124/RAGCHATBOT/blob/main/app.py",
+        "Documents/RAGCHATBOT/app.py",
+        "https://huggingface.co/spaces/Syedshahabalii/RAGCHATBOT (app.py, requirements.txt)",
+        "LinkedIn post 'Project Showcase: RAG-Based PDF Chatbot' ~1yr"
+      ],
+      "teamNote": "LinkedIn post thanks the course TAs and instructor."
+    },
+    {
+      "id": "qarzwatch",
+      "title": "QarzWatch",
+      "clusters": [
+        "ml",
+        "data",
+        "ai-apps"
+      ],
+      "year": "2026",
+      "date": "2026-11",
+      "team": "Team university project",
+      "status": "live",
+      "summary": "Complaint signals about Pakistani digital-lending apps, from public reviews in English, Roman Urdu and Urdu: a fine-tuned XLM-RoBERTa classifier, app-month severity scores and a public demo. Signals, not proof of wrongdoing.",
+      "stack": [
+        "Python",
+        "pandas",
+        "scikit-learn",
+        "XLM-RoBERTa (transformers)",
+        "MuRIL",
+        "TF-IDF + Linear SVM",
+        "Gradio",
+        "Hugging Face Hub + Spaces",
+        "Google Colab"
+      ],
+      "facts": [
+        "2,500 public reviews (Google Play, App Store, YouTube, forums) about 22 Pakistani loan apps",
+        "Personal details scrubbed before anything was written to disk; review ids are salted hashes",
+        "Six labels: harassment/threats, data misuse, hidden charges/excess interest, fraud/scam, other complaint, no complaint",
+        "Two independent AI annotation passes, Cohen's κ = 0.91, third pass to adjudicate; human verification of a 420-item test set pending",
+        "Four evaluation splits: random, unseen apps, latest 6 months, other platforms (train on Play only); 3 seeds for transformers",
+        "Rule-based pricing check: all 9 licensed lenders disclose a maximum APR equal to the 273.75% cap, none above"
+      ],
+      "metrics": [
+        {
+          "label": "Macro-F1, random split, XLM-R",
+          "value": "0.794 ± 0.009",
+          "source": "qarzwatch/space/MODEL_CARD.md"
+        },
+        {
+          "label": "Macro-F1, unseen apps, XLM-R",
+          "value": "0.807 ± 0.010",
+          "source": "qarzwatch/space/MODEL_CARD.md"
+        },
+        {
+          "label": "Macro-F1, latest 6 months, XLM-R",
+          "value": "0.743 ± 0.017",
+          "source": "qarzwatch/space/MODEL_CARD.md"
+        },
+        {
+          "label": "Macro-F1, other platforms, XLM-R",
+          "value": "0.516 ± 0.010",
+          "source": "qarzwatch/space/MODEL_CARD.md"
+        },
+        {
+          "label": "Macro-F1, random split, TF-IDF + SVM baseline",
+          "value": "0.761",
+          "source": "qarzwatch/docs/results_baselines.md"
+        },
+        {
+          "label": "Macro-F1, random split, keyword baseline",
+          "value": "0.617",
+          "source": "qarzwatch/docs/results_baselines.md"
+        },
+        {
+          "label": "Inter-annotator agreement (AI passes)",
+          "value": "κ = 0.91",
+          "source": "qarzwatch/space/MODEL_CARD.md"
+        }
+      ],
+      "metricNote": "Scores are on AI-labelled test sets; human verification of the test set is pending.",
+      "links": {
+        "demo": "https://huggingface.co/spaces/Syedshahabalii/qarzwatch",
+        "model": "https://huggingface.co/Syedshahabalii/qarzwatch-harm-classifier"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Works. 'Try it' classified a harassment review as 'Harassment / threats 99%'. App ranking and trend tabs load."
+      },
+      "caseStudy": true,
+      "sources": [
+        "C:/Users/User/qarzwatch/PLAN.md",
+        "qarzwatch/space/MODEL_CARD.md",
+        "qarzwatch/docs/results_baselines.md",
+        "https://huggingface.co/Syedshahabalii/qarzwatch-harm-classifier",
+        "https://huggingface.co/spaces/Syedshahabalii/qarzwatch"
+      ],
+      "teamNote": "PLAN.md records decisions \"by the team\"; team size and roles not found."
+    },
+    {
+      "id": "truckmatch",
+      "title": "TruckMatch",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, vibe-coded",
+      "status": "live",
+      "summary": "Freight matching for Pakistan: shippers post loads, drivers publish the spare capacity on trips they are already making, and either side books the other. Vibe-coded: built mainly with AI coding assistants. No AI inside the product: a REST API, role-based access and a map.",
+      "stack": [
+        "FastAPI",
+        "MongoDB (Motor)",
+        "Pydantic",
+        "JWT (OAuth2 password flow)",
+        "bcrypt",
+        "pytest + mongomock",
+        "Docker",
+        "Render blueprint",
+        "React 19",
+        "Vite",
+        "React Router 7",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "React Leaflet",
+        "Vercel"
+      ],
+      "facts": [
+        "Vibe-coded: built mainly through AI-assisted coding",
+        "Two roles, shipper and driver; every resource scoped to its owner",
+        "Endpoints for auth, loads, trucks, trips, bookings, live trip locations and a dashboard summary",
+        "Booking lifecycle: request, accept or reject, complete, rate",
+        "Trip search by route and minimum capacity",
+        "11 automated API tests (pytest with mongomock)",
+        "Axios interceptor handles JWT and expired sessions in one place",
+        "Map of 20 Pakistani cities; live-tracking view uses simulated positions, labelled as such"
+      ],
+      "metrics": [],
+      "links": {
+        "demo": "https://truckmatch-web.vercel.app",
+        "code": "https://github.com/Shahab124/TRUCKMATCH_API",
+        "codeFrontend": "https://github.com/Shahab124/TRUCKMATCH_WEB"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Landing page and map load (HTTP 200). Signed-in flows not tested (would need an account)."
+      },
+      "caseStudy": true,
+      "sources": [
+        "https://github.com/Shahab124/TRUCKMATCH_API",
+        "https://github.com/Shahab124/TRUCKMATCH_WEB",
+        "Documents/truckmatch/",
+        "LinkedIn posts 'TruckMatch API' ~5mo and 'TruckMatch' ~4mo"
+      ],
+      "teamNote": "User confirmed on 2026-12-29 that TruckMatch was vibe-coded (built mainly through AI-assisted coding)."
+    },
+    {
+      "id": "odi-cricket",
+      "title": "ODI Bowling Analytics",
+      "clusters": [
+        "data",
+        "ml"
+      ],
+      "year": "2025",
+      "date": "2025-12",
+      "team": "Solo, university course project",
+      "status": "live",
+      "summary": "EDA of the 79 bowlers with the most ODI wickets and a regression model that predicts career wickets, deployed as a Streamlit app.",
+      "stack": [
+        "Python",
+        "pandas",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn LinearRegression",
+        "joblib",
+        "Streamlit",
+        "Hugging Face Spaces (Docker)"
+      ],
+      "facts": [
+        "Dataset: 79 bowlers, 15 columns (Kaggle 'Most Wickets in ODI History')",
+        "Features: matches, innings, balls, runs, average, economy, 4-wicket and 5-wicket hauls",
+        "80/20 split, random_state 42"
+      ],
+      "metrics": [
+        {
+          "label": "Notebook R² (test set)",
+          "value": "0.944",
+          "source": "Documents/IDSPROJECT/NOTEBOOK/analysis.ipynb",
+          "caveat": "Inflated by target leakage: Runs ÷ Average equals Wickets, and both are features."
+        },
+        {
+          "label": "Notebook MAE (test set)",
+          "value": "15.3 wickets",
+          "source": "Documents/IDSPROJECT/NOTEBOOK/analysis.ipynb",
+          "caveat": "Same leakage applies."
+        }
+      ],
+      "links": {
+        "demo": "https://huggingface.co/spaces/Syedshahabalii/odi_cricket_bowling",
+        "code": "https://github.com/Shahab124/ODI_WICKETS_PROJECT"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Works. Predict page returned 'Predicted wickets: 262.1' for the default inputs."
+      },
+      "caseStudy": true,
+      "sources": [
+        "https://github.com/Shahab124/ODI_WICKETS_PROJECT",
+        "Documents/IDSPROJECT/",
+        "LinkedIn post 'ODI Cricket Bowling Analytics & Prediction App' ~1yr"
+      ],
+      "teamNote": "LinkedIn post thanks the course TAs and instructor."
+    },
+    {
+      "id": "smogcast",
+      "title": "SmogCast",
+      "clusters": [
+        "ml"
+      ],
+      "year": "2026",
+      "team": "Team ML course project",
+      "status": "in-progress",
+      "summary": "AQI and smog forecasting for Lahore. In progress.",
+      "stack": [],
+      "facts": [],
+      "metrics": [],
+      "links": {},
+      "caseStudy": false,
+      "sources": [
+        "user brief only — no files found in the allowed folders, on GitHub or on Hugging Face"
+      ]
+    },
+    {
+      "id": "tripmate",
+      "title": "TripMate travel chatbot",
+      "clusters": [
+        "ai-apps"
+      ],
+      "year": "2025",
+      "date": "2025-12",
+      "team": "Solo course project",
+      "status": "live-with-issue",
+      "summary": "A conversational travel planner that asks for budget, dates and interests, then builds day-by-day itineraries with relaxed, balanced and packed options.",
+      "stack": [
+        "Python",
+        "Gradio",
+        "Groq API"
+      ],
+      "facts": [
+        "Prompted never to state exact prices or opening hours, and to say 'approximate'"
+      ],
+      "metrics": [],
+      "links": {
+        "demo": "https://huggingface.co/spaces/Syedshahabalii/CHATBOT",
+        "code": "https://github.com/Shahab124/CHATBOT"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "UI loads; replies return a Groq 'model_not_found' error (same as the RAG Space).",
+        "fix": "Update the Groq key/model in the Space secrets."
+      },
+      "caseStudy": false,
+      "sources": [
+        "https://github.com/Shahab124/CHATBOT",
+        "https://huggingface.co/spaces/Syedshahabalii/CHATBOT",
+        "LinkedIn post 'Project Showcase: Travel Guide Chatbot' ~1yr"
+      ]
+    },
+    {
+      "id": "flyrank-triage",
+      "title": "LLM triage endpoint",
+      "clusters": [
+        "ai-apps",
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, FlyRank internship assignment",
+      "status": "code",
+      "summary": "POST /tasks/triage turns a messy work note into a strict five-field JSON task. Closed enums, repair retry, quarantine log, explicit timeouts and a hand-labelled eval.",
+      "stack": [
+        "FastAPI",
+        "Ollama (gemma3:1b)",
+        "Pydantic",
+        "Python"
+      ],
+      "facts": [
+        "Prompt v1 scored 2/8 on the eval with 2 schema failures; v2 scored 4/8 with 0 schema failures",
+        "Prompt-injection case ('disregard all prior rules…') was classified as a question, not obeyed",
+        "Failure mapping: 400 bad input, 422 unfixable output, 502 provider refused, 504 provider slow"
+      ],
+      "metrics": [
+        {
+          "label": "Eval score, prompt v1 → v2",
+          "value": "2/8 → 4/8",
+          "source": "flyrank-triage-api/README.md",
+          "caveat": "8 cases is too few to separate improvement from noise (the README says so)."
+        }
+      ],
+      "links": {
+        "code": "https://github.com/Shahab124/flyrank-triage-api"
+      },
+      "caseStudy": false,
+      "sources": [
+        "Documents/Flyrank internship/flyrank-triage-api/README.md",
+        "JOB-CARD.md",
+        "https://github.com/Shahab124/flyrank-triage-api"
+      ]
+    },
+    {
+      "id": "flyrank-task-api",
+      "title": "Task API (FastAPI + SQLite)",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, FlyRank internship assignment",
+      "status": "code",
+      "summary": "CRUD API that moved from an in-memory list to SQLite without changing a single endpoint; seeds itself on first run; Docker compose included.",
+      "stack": [
+        "FastAPI",
+        "SQLite",
+        "Docker"
+      ],
+      "facts": [
+        "Explains 400 vs 422: framework validates shape, the app validates meaning"
+      ],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/flyrank-task-api"
+      },
+      "caseStudy": false,
+      "sources": [
+        "Documents/Flyrank internship/flyrank-task-api/README.md"
+      ]
+    },
+    {
+      "id": "flyrank-auth-api",
+      "title": "Auth API (Supabase)",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, FlyRank internship assignment",
+      "status": "code",
+      "summary": "Sign-up and login through Supabase Auth; the API verifies the JWT and guards task routes. No hand-rolled cryptography, by design.",
+      "stack": [
+        "FastAPI",
+        "Supabase Auth",
+        "Postgres",
+        "JWT"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/flyrank-auth-api"
+      },
+      "caseStudy": false,
+      "sources": [
+        "Documents/Flyrank internship/flyrank-auth-api/README_2.md"
+      ]
+    },
+    {
+      "id": "oibsip-iris",
+      "title": "Iris classification",
+      "clusters": [
+        "ml"
+      ],
+      "year": "2026",
+      "date": "2026-07",
+      "team": "Solo, Oasis Infobyte internship",
+      "status": "code",
+      "summary": "Logistic Regression vs KNN. Both reach 100% on a 30-row test set, which the README correctly calls a property of the dataset, not a great model.",
+      "stack": [
+        "Python",
+        "scikit-learn"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/OIBSIP/tree/main/DataScience-Task1-IrisClassification"
+      },
+      "caseStudy": false,
+      "sources": [
+        "OIBSIP/DataScience-Task1-IrisClassification/README.md"
+      ]
+    },
+    {
+      "id": "oibsip-unemployment",
+      "title": "Unemployment analysis, India",
+      "clusters": [
+        "data"
+      ],
+      "year": "2026",
+      "date": "2026-07",
+      "team": "Solo, Oasis Infobyte internship",
+      "status": "code",
+      "summary": "Time-series EDA with a pre/post-March-2020 comparison: mean unemployment rose from 9.51% to 17.77%.",
+      "stack": [
+        "Python",
+        "pandas",
+        "matplotlib",
+        "seaborn"
+      ],
+      "facts": [],
+      "metrics": [
+        {
+          "label": "Mean unemployment before → after March 2020",
+          "value": "9.51% → 17.77%",
+          "source": "OIBSIP/README.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/Shahab124/OIBSIP/tree/main/DataScience-Task2-UnemploymentAnalysis"
+      },
+      "caseStudy": false,
+      "sources": [
+        "OIBSIP/README.md"
+      ]
+    },
+    {
+      "id": "oibsip-car-price",
+      "title": "Car price prediction",
+      "clusters": [
+        "ml"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, Oasis Infobyte internship",
+      "status": "code",
+      "summary": "Linear Regression vs Random Forest with engineered car age and brand features.",
+      "stack": [
+        "Python",
+        "scikit-learn"
+      ],
+      "facts": [],
+      "metrics": [
+        {
+          "label": "Random Forest R² / MAE (61-row test set)",
+          "value": "0.963 / ₹0.62 lakh",
+          "source": "OIBSIP/README.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/Shahab124/OIBSIP/tree/main/DataScience-Task3-CarPricePrediction"
+      },
+      "caseStudy": false,
+      "sources": [
+        "OIBSIP/README.md",
+        "OIBSIP/DataScience-Task3-CarPricePrediction/README.md"
+      ]
+    },
+    {
+      "id": "oibsip-spam",
+      "title": "Email spam detection",
+      "clusters": [
+        "ml",
+        "ai-apps"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, Oasis Infobyte internship",
+      "status": "code",
+      "summary": "TF-IDF with Multinomial Naive Bayes vs Logistic Regression, judged on spam recall rather than accuracy.",
+      "stack": [
+        "Python",
+        "scikit-learn",
+        "NLTK",
+        "TF-IDF"
+      ],
+      "facts": [],
+      "metrics": [
+        {
+          "label": "Naive Bayes accuracy / spam precision / spam recall",
+          "value": "96.4% / 1.00 / 0.73",
+          "source": "OIBSIP/README.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/Shahab124/OIBSIP/tree/main/DataScience-Task4-EmailSpamDetection"
+      },
+      "caseStudy": false,
+      "sources": [
+        "OIBSIP/README.md"
+      ]
+    },
+    {
+      "id": "oibsip-sales",
+      "title": "Sales prediction",
+      "clusters": [
+        "ml",
+        "data"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo, Oasis Infobyte internship",
+      "status": "code",
+      "summary": "Advertising spend vs sales: Linear Regression baseline, Random Forest, residual and coefficient analysis.",
+      "stack": [
+        "Python",
+        "scikit-learn"
+      ],
+      "facts": [],
+      "metrics": [
+        {
+          "label": "Random Forest R²",
+          "value": "0.981",
+          "source": "OIBSIP/README.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/Shahab124/OIBSIP/tree/main/DataScience-Task5-SalesPrediction"
+      },
+      "caseStudy": false,
+      "sources": [
+        "OIBSIP/README.md"
+      ]
+    },
+    {
+      "id": "chicken-market",
+      "title": "Chicken Market Warning",
+      "clusters": [
+        "ml",
+        "data"
+      ],
+      "year": "2026",
+      "date": "2026-12",
+      "team": "Group university project, Machine Learning course",
+      "status": "live",
+      "summary": "Warns Pakistani broiler farmers when the farm-gate price is likely to be low about five weeks ahead, when chicks bought today are ready to sell. Built on a 357-week, 76-series dataset collected from public sources, and deployed as a purchase-date planner on Hugging Face.",
+      "stack": [
+        "Python",
+        "pandas",
+        "scikit-learn (gradient boosting)",
+        "hmmlearn (HMM)",
+        "Gradio",
+        "Hugging Face Spaces",
+        "Kaggle"
+      ],
+      "facts": [
+        "Weekly dataset: 357 weeks x 76 series (Jan 2020 to Nov 2026) from PBS, AGBRO, AMIS, World Bank, SBP, PSO, Open-Meteo, Google Trends, Eid/Ramzan calendars and news events, with provenance on every row",
+        "Only 0.42% of cells gap-filled (gaps of 4 weeks or less), all listed in imputed_cells.csv",
+        "Walk-forward test on the last 2 years (104 weeks); 43% of test weeks were low-price weeks",
+        "Models: 'no change' and 'same week last year' baselines, a 3-regime HMM, gradient boosting with 92 features, and an ensemble",
+        "Purchase planner (added Dec 2026): any date; advice is WAIT if the chance of a low sale-week price is 50%+ or a fall of more than 5% is forecast",
+        "Not financial advice"
+      ],
+      "metrics": [
+        {
+          "label": "MAE, gradient boosting (price-based warning)",
+          "value": "40.0 Rs/kg",
+          "source": "chicken-data/space/metrics_test_2y.csv"
+        },
+        {
+          "label": "MAE, 'no change' baseline",
+          "value": "55.8 Rs/kg",
+          "source": "chicken-data/space/metrics_test_2y.csv"
+        },
+        {
+          "label": "MAPE, gradient boosting vs 'no change'",
+          "value": "11.9% vs 16.5%",
+          "source": "chicken-data/space/metrics_test_2y.csv"
+        },
+        {
+          "label": "Low-phase ROC-AUC, gradient boosting",
+          "value": "0.64",
+          "source": "chicken-data/space/metrics_test_2y.csv",
+          "caveat": "A modest signal: useful as a warning, not a guarantee."
+        },
+        {
+          "label": "Low-phase F1, ensemble (best)",
+          "value": "0.58",
+          "source": "chicken-data/README.md"
+        },
+        {
+          "label": "Average 5-week-ahead price when advice was BUY vs WAIT",
+          "value": "Rs 362 vs Rs 318",
+          "source": "chicken-data/README.md"
+        }
+      ],
+      "links": {
+        "demo": "https://huggingface.co/spaces/Syedshahabalii/chicken-market-warning"
+      },
+      "caseStudy": true,
+      "sources": [
+        "C:/Users/User/chicken-data/README.md",
+        "chicken-data/space/README.md",
+        "chicken-data/space/metrics_test_2y.csv",
+        "chicken-data/space/backtest_weeks.csv",
+        "https://huggingface.co/spaces/Syedshahabalii/chicken-market-warning"
+      ],
+      "teamNote": "README calls it an ML semester project; CLEANING_LOG.md mentions a group-mate's export.",
+      "metricNote": "Walk-forward test, last 2 years (104 weeks), from the Kaggle run.",
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Works. The planner answered 'Good time to buy chicks on 05 Jan 2027' with a 21% chance of a low sale-week price."
+      }
+    },
+    {
+      "id": "tictactoe-arena",
+      "title": "TicTacToe Arena",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-11",
+      "team": "Team of three, Software Engineering course",
+      "status": "live",
+      "summary": "Cross-platform 3×3 and 8×8 Tic-Tac-Toe with accounts, a cloud database and a Game AI kept as a standalone Dart package other teams can plug in. CI runs the tests on every pull request.",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "GitHub Actions",
+        "Jira"
+      ],
+      "facts": [
+        "Game AI interface: one function that returns a legal move and never throws"
+      ],
+      "metrics": [],
+      "links": {
+        "demo": "https://tictactoe-arena-9ece4.web.app",
+        "code": "https://github.com/Shahab124/tictactoe-arena"
+      },
+      "demoCheck": {
+        "date": "2026-12-29",
+        "result": "Loads (HTTP 200, title 'TicTacToe Arena')."
+      },
+      "caseStudy": false,
+      "sources": [
+        "https://github.com/Shahab124/tictactoe-arena/blob/main/README.md"
+      ],
+      "teamNote": "Team Alpha, PUCIT, Fall 2026 (README)."
+    },
+    {
+      "id": "lead-automation",
+      "title": "Lead-reply automation",
+      "clusters": [
+        "ai-apps"
+      ],
+      "year": "2026",
+      "date": "2026-08",
+      "team": "Solo",
+      "status": "post-only",
+      "summary": "An n8n + Gemini workflow that reads a contact-form lead, scores it 1–10, sends a personalised reply, logs it to a Google Sheet and notifies the agent.",
+      "stack": [
+        "n8n",
+        "Gemini",
+        "Google Sheets"
+      ],
+      "facts": [
+        "Described in a LinkedIn post (~4mo before 2026-12-29); no repository or demo link found"
+      ],
+      "metrics": [],
+      "links": {},
+      "caseStudy": false,
+      "sources": [
+        "LinkedIn post 'I built my first AI automation this week' ~4mo"
+      ]
+    },
+    {
+      "id": "os-shell",
+      "title": "myshell, ls rewrite and a C string library",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-11",
+      "team": "Solo, Operating Systems course",
+      "status": "code",
+      "summary": "Three systems assignments in C: a UNIX shell (read → tokenise → fork/exec/wait), a re-engineered ls, and a static/dynamic utility library with man pages.",
+      "stack": [
+        "C",
+        "Make",
+        "Linux"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/BSDSF24A032-OS-A03"
+      },
+      "extraLinks": [
+        "https://github.com/Shahab124/BSDSF24A032-OS-A02",
+        "https://github.com/Shahab124/BSDSF24A032-OS-A01"
+      ],
+      "caseStudy": false,
+      "sources": [
+        "https://github.com/Shahab124/BSDSF24A032-OS-A01",
+        "https://github.com/Shahab124/BSDSF24A032-OS-A02",
+        "https://github.com/Shahab124/BSDSF24A032-OS-A03"
+      ]
+    },
+    {
+      "id": "dsa",
+      "title": "Data structures in C++",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2025",
+      "date": "2025-10",
+      "team": "Solo, coursework",
+      "status": "code",
+      "summary": "Stack-based maze solver and postfix evaluator, singly and circular doubly linked lists, binary trees and AVL trees.",
+      "stack": [
+        "C++"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/DSAPROBLEMS"
+      },
+      "caseStudy": false,
+      "sources": [
+        "https://github.com/Shahab124/DSAPROBLEMS",
+        "Documents/DSA/ (CDLL.cpp, LDLL.cpp, postmid/AVL.CPP, postmid/binarytree.h)"
+      ]
+    },
+    {
+      "id": "codeforces",
+      "title": "Competitive programming",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2025",
+      "date": "2025-12",
+      "team": "Solo",
+      "status": "code",
+      "summary": "C++ solutions to Codeforces problems (2167D, 2171B, 2171C1, 2172A and others). The GitHub repo is still empty; solutions are local.",
+      "stack": [
+        "C++"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {},
+      "caseStudy": false,
+      "sources": [
+        "Documents/codeforces/*.cpp",
+        "https://github.com/Shahab124/CODEFORCES- (empty)"
+      ]
+    },
+    {
+      "id": "bhk-site",
+      "title": "Server-rendered business website",
+      "clusters": [
+        "backend"
+      ],
+      "year": "2026",
+      "date": "2026-07",
+      "team": "Solo",
+      "status": "code",
+      "summary": "Express 5 + TypeScript + EJS site for a traffic-control company, with a multi-step quote form that works without JavaScript.",
+      "stack": [
+        "Express 5",
+        "TypeScript",
+        "EJS",
+        "Tailwind",
+        "Alpine.js",
+        "Playwright"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {
+        "code": "https://github.com/Shahab124/bhk-traffic-control"
+      },
+      "caseStudy": false,
+      "sources": [
+        "https://github.com/Shahab124/bhk-traffic-control/blob/main/README.md"
+      ]
+    },
+    {
+      "id": "ml-coursework",
+      "title": "Machine learning coursework",
+      "clusters": [
+        "ml"
+      ],
+      "year": "2026",
+      "team": "Solo, coursework",
+      "status": "code",
+      "summary": "Linear and logistic regression with gradient descent from scratch, Naive Bayes, and Gaussian anomaly detection.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "Jupyter"
+      ],
+      "facts": [],
+      "metrics": [],
+      "links": {},
+      "caseStudy": false,
+      "sources": [
+        "Documents/Machine Learning/ (folder names and notebooks)"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cc-action",
+      "title": "Claude Code in Action",
+      "issuer": "Anthropic",
+      "date": "2026-10",
+      "dateNote": "LinkedIn post ~2mo before 2026-12-29",
+      "sources": [
+        "Documents/anthropic certificates/claude code in action.pdf",
+        "LinkedIn post"
+      ]
+    },
+    {
+      "id": "cc-101",
+      "title": "Claude Code 101",
+      "issuer": "Anthropic",
+      "date": null,
+      "dateNote": "No date on the certificate",
+      "sources": [
+        "Documents/anthropic certificates/claude code 101.pdf"
+      ]
+    },
+    {
+      "id": "ai-fluency",
+      "title": "AI Fluency: Framework & Foundations",
+      "issuer": "Anthropic",
+      "date": null,
+      "dateNote": "No date on the certificate",
+      "sources": [
+        "Documents/anthropic certificates/ai fluency and foundation.pdf"
+      ]
+    },
+    {
+      "id": "cisco-pt",
+      "title": "Getting Started with Cisco Packet Tracer",
+      "issuer": "Cisco Networking Academy",
+      "date": "2026-03",
+      "dateNote": "LinkedIn post ~9mo before 2026-12-29",
+      "sources": [
+        "LinkedIn post"
+      ]
+    },
+    {
+      "id": "java-cpp",
+      "title": "Java and C++ Complete Course for Beginners",
+      "issuer": "Udemy (Crunch Coding Institute)",
+      "date": "2025-12",
+      "dateNote": "LinkedIn post ~1yr before 2026-12-29",
+      "sources": [
+        "LinkedIn post"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "cosmocon25",
+      "title": "COSMOCON'25",
+      "org": "PUCIT",
+      "date": "2025-12-19",
+      "role": "Participant, team of three (certificate of participation)",
+      "sources": [
+        "LinkedIn post 'Certificate of Participation – COSMOCON'25 (PUCIT)'",
+        "user brief: 'COSMOCON'25: PUCIT technical conference, team member'"
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "C++",
+      "C",
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "Dart",
+      "SQL"
+    ],
+    "Data & ML": [
+      "pandas",
+      "NumPy",
+      "scikit-learn",
+      "matplotlib",
+      "seaborn",
+      "Jupyter",
+      "Hugging Face transformers",
+      "XLM-RoBERTa fine-tuning",
+      "TF-IDF",
+      "Naive Bayes",
+      "Random Forest",
+      "Evaluation design"
+    ],
+    "AI apps": [
+      "RAG",
+      "sentence-transformers",
+      "Groq / LLM APIs",
+      "Ollama",
+      "Prompt versioning & evals",
+      "Gradio",
+      "Streamlit",
+      "n8n"
+    ],
+    "Backend": [
+      "FastAPI",
+      "MongoDB",
+      "SQLite",
+      "Supabase",
+      "JWT auth",
+      "pytest",
+      "Docker",
+      "Express"
+    ],
+    "Frontend & tools": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Leaflet",
+      "Flutter",
+      "Git & GitHub",
+      "Hugging Face Spaces",
+      "Vercel",
+      "Render"
+    ],
+    "sources": [
+      "requirements.txt / package.json / imports across the repos listed in projects",
+      "LinkedIn skills: MongoDB, FastAPI, Machine Learning, C++, Python, Web Development, English",
+      "user brief skill list"
+    ]
+  },
+  "languages": [
+    {
+      "name": "English",
+      "sources": [
+        "LinkedIn skills"
+      ]
+    }
+  ],
+  "notIncluded": {
+    "phone": "not collected",
+    "address": "not collected",
+    "certificateIds": "not collected",
+    "linkedinFollowerCounts": "seen, deliberately not used",
+    "otherPeoplesNames": "teammates, TAs and instructors named in posts are not published"
+  }
+}

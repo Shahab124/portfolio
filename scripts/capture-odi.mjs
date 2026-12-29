@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1440, height: 1300 } })).newPage();
+await p.goto('https://syedshahabalii-odi-cricket-bowling.hf.space/', { waitUntil: 'networkidle', timeout: 120000 });
+await p.waitForTimeout(5000);
+const f = (await p.locator('iframe').count()) ? p.frameLocator('iframe').first() : p;
+await f.getByText('Predict Wickets').click(); await p.waitForTimeout(2500);
+await f.getByRole('button', { name: 'Predict' }).click(); await p.waitForTimeout(3500);
+await p.screenshot({ path: 'assets/shots/odi-predict.png', clip: { x: 0, y: 160, width: 1440, height: 1000 } });
+await b.close(); console.log('ok');
