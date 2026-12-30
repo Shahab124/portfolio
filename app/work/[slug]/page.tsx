@@ -65,7 +65,7 @@ export default async function CaseStudyPage({ params }: PageProps<'/work/[slug]'
         <div className="md:col-span-6">
           <ViewTransition name={`cover-${p.id}`} share="morph" default="none">
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-line">
-              <Image src={covers[c.image]} alt={c.imageAlt} fill priority sizes="(max-width: 768px) 92vw, 46vw" className="object-cover object-top" placeholder="blur" />
+              <Image src={covers[c.image]} alt={c.imageAlt} fill preload fetchPriority="high" sizes="(max-width: 768px) 92vw, 46vw" className="object-cover object-top" placeholder="blur" />
             </div>
           </ViewTransition>
           <p className="mono mt-3 text-fog">Screenshot of the live app, captured 29 Dec 2026.</p>

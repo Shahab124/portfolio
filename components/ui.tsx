@@ -33,7 +33,7 @@ export function MagneticButton({ href, children, variant = 'solid', external, cl
 }
 
 /** Image that ripples through an SVG displacement filter on hover. */
-export function DistortImage({ src, alt, sizes, className = '', priority }: { src: StaticImageData; alt: string; sizes: string; className?: string; priority?: boolean }) {
+export function DistortImage({ src, alt, sizes, className = '' }: { src: StaticImageData; alt: string; sizes: string; className?: string }) {
   const id = useId().replace(/:/g, '');
   const disp = useRef<SVGFEDisplacementMapElement>(null);
   const turb = useRef<SVGFETurbulenceElement>(null);
@@ -63,7 +63,7 @@ export function DistortImage({ src, alt, sizes, className = '', priority }: { sr
         </filter>
       </svg>
       <div className="h-full w-full" style={{ filter: `url(#d-${id})` }}>
-        <Image src={src} alt={alt} sizes={sizes} priority={priority} placeholder="blur" className="h-full w-full object-cover object-top" />
+        <Image src={src} alt={alt} sizes={sizes} placeholder="blur" className="h-full w-full object-cover object-top" />
       </div>
     </div>
   );

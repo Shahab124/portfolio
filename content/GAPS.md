@@ -18,10 +18,6 @@ or contradictory. Fix the fact, then edit `content/profile.json`.
    `site/public/Mohammed-Shahab-Resume.pdf` (without phone number or address) and set
    `resume` in `content/site.ts`.
 
-4. **Site address is a placeholder.** `site.url` in `content/site.ts` is
-   `https://mohammed-shahab.vercel.app` (not deployed). Canonical links, the sitemap, the social
-   image URL and the structured data use it. Replace it with the real address after deploying.
-
 ## Conflicts (the site uses the bold choice)
 | Topic | Source A | Source B | Used |
 |---|---|---|---|

@@ -4,6 +4,8 @@
 portrait, then four clusters of work, a calm field behind the projects, the timeline, and finally a
 single point beside the invitation to get in touch.
 
+**Live:** https://mohammed-shahab.vercel.app · **Code:** https://github.com/Shahab124/portfolio
+
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · three.js (React Three Fiber) · GSAP · Lenis · Motion
 
 ---
@@ -95,24 +97,18 @@ Last local audit (production build, Lighthouse 13, 29 Dec 2026; reports in `desi
 Desktop varies because desktops deliberately play the WebGL opening on load. Measured frame rate
 on an Intel UHD integrated GPU: 57–60 fps in every scene.
 
-## Deploy to Vercel (when you decide to)
+## Deployment
 
-Nothing has been deployed. When you are ready:
+The site is deployed on Vercel as the project `mohammed-shahab` (https://mohammed-shahab.vercel.app),
+connected to `github.com/Shahab124/portfolio`. Every push to `main` redeploys automatically:
 
-1. Push this `site` folder to a GitHub repository (for example `Shahab124/portfolio`):
-   ```bash
-   cd site
-   git remote add origin https://github.com/Shahab124/portfolio.git
-   git push -u origin main
-   ```
-2. Go to https://vercel.com/new, sign in with GitHub and import the repository.
-3. Framework preset: **Next.js** (detected). Root directory: the repository root (or `site` if you
-   push the whole Portfolio folder). Build command `next build`, output handled automatically.
-   No environment variables are needed.
-4. Click **Deploy**. Vercel gives you a URL like `https://portfolio-xxxx.vercel.app`.
-5. Put that URL (or your custom domain) in `site.url` in `content/site.ts`, commit and push;
-   Vercel redeploys automatically.
-6. Optional custom domain: Vercel project → Settings → Domains → add your domain and follow the
-   DNS instructions.
-7. After the first deploy, run PageSpeed Insights (https://pagespeed.web.dev) on the live URL and
-   share the link in Search Console so Google picks up the sitemap (`/sitemap.xml`).
+```bash
+git add -A
+git commit -m "Update content"
+git push
+```
+
+- Custom domain (optional): Vercel → project → Settings → Domains → add the domain, follow the DNS
+  steps, then change `site.url` in `content/site.ts` and push.
+- After big changes, check https://pagespeed.web.dev with the live URL, and submit
+  `https://mohammed-shahab.vercel.app/sitemap.xml` in Google Search Console.

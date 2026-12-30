@@ -52,7 +52,9 @@ export default function Hero() {
           src={portrait.cutout}
           alt="Portrait of Mohammed Shahab in a black leather jacket over a garnet jumper"
           fill
-          priority
+          preload
+          fetchPriority="high"
+          quality={60}
           sizes="(max-width: 1023px) 42vh, 69vh"
           className="object-contain object-bottom"
         />

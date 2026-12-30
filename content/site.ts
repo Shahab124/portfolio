@@ -2,7 +2,7 @@
 import type { ClusterId } from './index';
 
 export const site = {
-  url: 'https://mohammed-shahab.vercel.app', // change after deploying (used for sitemap, OG and JSON-LD)
+  url: 'https://mohammed-shahab.vercel.app', // live address (used for sitemap, OG and JSON-LD); change if you add a custom domain
   title: 'Mohammed Shahab — data, ML and backend developer',
   description:
     'Mohammed Shahab is a BS Data Science student at PUCIT, Lahore, who builds ML models, AI apps and the FastAPI backends that ship them. Open to internships.',
