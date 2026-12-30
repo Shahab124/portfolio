@@ -86,16 +86,17 @@ node scripts/shoot.mjs http://localhost:3000 390,1440 --reduced  # static versio
 node scripts/test-demos.mjs rag                        # end-to-end check of a live demo
 ```
 
-Last local audit (production build, Lighthouse 13, 29 Dec 2026; reports in `design/lighthouse/`):
+Google PageSpeed Insights on the live site (30 Dec 2026,
+https://pagespeed.web.dev/analysis/https-mohammed-shahab-vercel-app/xiabwj7haeyqmcjxm7hed3):
 
-| Page | Mobile performance | Desktop performance | Accessibility | Best practices | SEO |
-|---|---|---|---|---|---|
-| Home | 96–98 (LCP 1.4–1.5 s) | 75–89 (LCP 0.4 s) | 100 | 100 | 100 |
-| Case study | 81–84 (LCP 1.1 s) | — | 100 | 100 | 100 |
-| Archive | 99–100 | — | 100 | 100 | 100 |
+| Form factor | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
+|---|---|---|---|---|---|---|---|
+| Mobile | 100 | 100 | 100 | 100 | 1.4 s | 0 ms | 0 |
+| Desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 ms | 0 |
 
-Desktop varies because desktops deliberately play the WebGL opening on load. Measured frame rate
-on an Intel UHD integrated GPU: 57–60 fps in every scene.
+Frame rate on an Intel UHD integrated GPU: 57–60 fps in every scene. Local Lighthouse runs on this
+laptop vary more (the laptop's own load affects them); reports from those runs are in `design/lighthouse/`
+(not committed).
 
 ## Deployment
 
